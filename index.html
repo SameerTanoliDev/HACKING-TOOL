@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hacker Toolkit - Educational Purpose Only</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+  color: #ddd;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center title since logo removed */
+  padding: 20px 40px;
+  background: linear-gradient(90deg, #111111, #333333);
+  border-bottom: 2px solid #888;
+  box-shadow: 0 3px 6px rgba(255 255 255 / 0.1);
+  flex-shrink: 0;
+}
+
+.navbar h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #d4af37, #b8860b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 5px #b8860b,
+    0 0 12px #d4af37;
+  letter-spacing: 2px;
+  user-select: none;
+}
+
+/* Hero Section */
+.hero {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+  max-width: 900px;
+  margin: 40px auto 60px auto;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  font-size: 3.8rem;
+  background: linear-gradient(45deg, #d4af37, #b8860b, #f0c75e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 10px #d4af37,
+    0 0 20px #b8860b;
+  margin-bottom: 30px;
+  line-height: 1.1;
+  user-select: none;
+}
+
+/* Bold highlight for specific words */
+.hero p {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #bbb;
+  max-width: 720px;
+  margin-bottom: 40px;
+  font-weight: 400;
+  user-select: text;
+}
+
+.hero p strong {
+  font-weight: 900;
+  background: linear-gradient(90deg, #d4af37, #b8860b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    0 0 5px #b8860b,
+    0 0 10px #d4af37;
+}
+
+/* Warning Box */
+.warning {
+  background: #1e1e1e;
+  border: 2px solid #b8860b;
+  padding: 20px 30px;
+  border-radius: 12px;
+  color: #f0c75e;
+  font-weight: 700;
+  font-size: 1.1rem;
+  max-width: 700px;
+  box-shadow:
+    0 0 15px #b8860b;
+  user-select: none;
+}
+
+/* Button */
+.btn {
+  margin-top: 40px;
+  padding: 16px 40px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(45deg, #d4af37, #b8860b);
+  border: none;
+  border-radius: 25px;
+  color: #111;
+  cursor: pointer;
+  box-shadow:
+    0 4px 15px #f0c75e;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.btn:hover {
+  background: linear-gradient(45deg, #f0c75e, #b8860b);
+  box-shadow:
+    0 0 30px #f0c75e,
+    0 0 40px #b8860b;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 20px;
+  background: linear-gradient(90deg, #111111, #333333);
+  border-top: 2px solid #888;
+  color: #888;
+  font-size: 0.9rem;
+  letter-spacing: 0.6px;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+  .hero p {
+    font-size: 1.1rem;
+  }
+  .btn {
+    padding: 14px 30px;
+    font-size: 1rem;
+  }
+  .navbar h2 {
+    font-size: 2rem;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>Hacker Zone</h2>
+</nav>
+
+<section class="hero">
+  <h1>Welcome To <strong>Hacker</strong> Educational Platform</h1>
+
+  <p>
+    This website is created to provide knowledge about cybersecurity,
+    <strong>ethical hacking</strong> concepts, and digital security awareness.
+    Our mission is to educate people about how hacking works
+    so they can protect themselves from cyber attacks.
+    <br /><br />
+    <strong>Only</strong> For <strong>Educational</strong> Purpose.
+  </p>
+
+  <div class="warning">
+    ⚠️ This Website is <strong>Only For Educational Purpose</strong>.  
+    We Do Not Support Any Illegal Activity.
+  </div>
+
+  <button class="btn" onclick="alert('More features coming soon!')">Explore Learning</button>
+</section>
+
+<footer>
+  © 2026 Hacker Educational Platform | All Rights Reserved
+</footer>
+
+</body>
+</html>
